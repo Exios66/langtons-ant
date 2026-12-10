@@ -50,7 +50,7 @@ npm run test:e2e   # builds, then Playwright UI tests in tests/e2e/ (Chromium)
 ## Documentation
 
 - Keep `README.md` in step with the code. `tests/docs.test.ts` checks some claims: the bibliography count, the preset gallery, and the Roadmap.
-- The test badge in `README.md` (`tests-N%20passing`) is updated by hand. Update it when the number of passing unit tests changes.
+- The test-count badge in `README.md` (`unit_tests-N-informational`) is a plain count, updated by hand. Update it, and its alt text, when the number of unit tests changes.
 - Update the README Testing and Roadmap sections when adding test suites or shipping roadmap items.
 
 ## Code review
